@@ -1,6 +1,8 @@
 # ax-ih-basics
 
-동아시아/한국 사상사 연구자를 위한 Claude Code 입문 코스.
+AX(AI Transformation) of Intellectual History (Basics) - 사상사 연구자를 위한 Claude Code 기초 코스.
+
+(예제 및 실습은 한국/동아시아 사상사 연구를 대상으로 설계되었습니다. 그러나 코스를 통해 학습하는 내용은 모든 필드의 사상사/지성사 연구에 적용될 수 있습니다.)
 
 ## 이게 뭔데?
 
