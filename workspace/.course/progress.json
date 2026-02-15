@@ -1,0 +1,74 @@
+{
+  "module_01": {
+    "lesson_01": {
+      "step_1": false,
+      "step_2": false,
+      "step_3": false,
+      "step_4": false
+    },
+    "lesson_02": {
+      "step_1": false,
+      "step_2": false,
+      "step_3": false
+    },
+    "lesson_03": {
+      "step_1": false,
+      "step_2": false,
+      "step_3": false,
+      "step_4": false
+    },
+    "lesson_04": {
+      "step_1": false,
+      "step_2": false,
+      "step_3": false,
+      "step_4": false
+    },
+    "lesson_05": {
+      "step_1": false,
+      "step_2": false,
+      "step_3": false,
+      "step_4": false,
+      "step_5": false,
+      "step_6": false
+    }
+  },
+  "module_02": {
+    "lesson_01": {
+      "step_1": false,
+      "step_2": false,
+      "step_3": false,
+      "step_4": false
+    },
+  "module_02": {
+    "lesson_01": {
+      "step_1": true,
+      "step_2": true,
+      "step_3": false,
+      "step_4": false
+    },
+    "lesson_02": {
+      "step_1": false,
+      "step_2": false,
+      "step_3": false,
+      "step_4": false
+    },
+    "lesson_03": {
+      "step_1": false,
+      "step_2": false,
+      "step_3": false,
+      "step_4": false
+    },
+    "lesson_04": {
+      "step_1": false,
+      "step_2": false,
+      "step_3": false,
+      "step_4": false
+    },
+    "lesson_05": {
+      "step_1": false,
+      "step_2": false,
+      "step_3": false,
+      "step_4": false
+    }
+  }
+}
